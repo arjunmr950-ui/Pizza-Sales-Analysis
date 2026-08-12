@@ -22,7 +22,8 @@ This project analyzes pizza sales data using SQL for data extraction and Excel f
 ## 📊 Dashboard Preview  
 
 ### 🔹 Main Dashboard  
-![Dashboard](./Screenshot%202026-05-01%20003047.png)
+![Sales Analysis](./Screenshot%202026-05-01%20003100.png)
+
 
 ### 🔹 Sales Analysis (Category & Size)  
 ![Sales Analysis](./Screenshot%202026-05-01%20003100.png)
@@ -30,7 +31,8 @@ This project analyzes pizza sales data using SQL for data extraction and Excel f
 ### 🔹 Pivot & Chart Insights  
 ![Charts](./Screenshot%202026-05-01%20003134.png)
 
----
+### 🔹 DATA SET  
+![Dashboard](./Screenshot%202026-05-01%20003047.png)
 
 ## 📈 Key Insights  
 - 💰 Total Revenue: **$69,793.30**  
