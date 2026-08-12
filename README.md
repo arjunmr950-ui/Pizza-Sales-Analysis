@@ -26,6 +26,7 @@ This project analyzes pizza sales data using SQL for data extraction and Excel f
 
 
 ### 🔹 Sales Analysis (Category & Size)  
+
 ![Charts](./Screenshot%202026-05-01%20003134.png)
 
 
